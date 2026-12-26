@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Your Portfolio | FolioFlow</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="builder.css" />
+  </head>
+
+  <body>
+    <div class="builder-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <a href="index.html" class="brand">FolioFlow.</a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav>
+          <a href="#" class="sidebar-link active" data-step="0"
+            >01. Personal Details</a
+          >
+          <a href="#" class="sidebar-link" data-step="1">02. About Me</a>
+          <a href="#" class="sidebar-link" data-step="2">03. Skills</a>
+          <a href="#" class="sidebar-link" data-step="3">04. Projects</a>
+          <a href="#" class="sidebar-link" data-step="4">05. Education</a>
+          <a href="#" class="sidebar-link" data-step="5">06. Social Links</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <p>Build your professional identity.</p>
+          <a href="index.html">← Back to Home</a>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="builder-main">
+        <header class="builder-header">
+          <div>
+            <span class="eyebrow">PORTFOLIO WORKSPACE</span>
+            <h1>Create Your Portfolio</h1>
+            <p id="step-description">Let's start with the basics about you.</p>
+          </div>
+
+          <div class="progress-info">
+            <span id="step-count">Step 1 of 6</span>
+            <div class="progress">
+              <div
+                class="progress-bar"
+                id="progress-bar"
+                style="width: 16.66%"
+              ></div>
+            </div>
+          </div>
+        </header>
+
+        <section class="form-card">
+          <form id="portfolio-form">
+            <!-- STEP 1: PERSONAL DETAILS -->
+            <div class="form-step active">
+              <div class="form-heading">
+                <h2>Personal Information</h2>
+                <p>Tell us who you are and what you do.</p>
+              </div>
+
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <label for="fullName">Full Name *</label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    class="form-control"
+                    placeholder="e.g. Alex Morgan"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6">
+                  <label for="profession">Professional Title *</label>
+                  <input
+                    type="text"
+                    id="profession"
+                    class="form-control"
+                    placeholder="e.g. Frontend Developer"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email">Email Address *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-control"
+                    placeholder="alex@example.com"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6">
+                  <label for="location">Location</label>
+                  <input
+                    type="text"
+                    id="location"
+                    class="form-control"
+                    placeholder="Mumbai, India"
+                  />
+                </div>
+
+                <div class="col-12">
+                  <label for="tagline">Professional Tagline</label>
+                  <input
+                    type="text"
+                    id="tagline"
+                    class="form-control"
+                    placeholder="A short sentence about you"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 2: ABOUT ME -->
+            <div class="form-step">
+              <div class="form-heading">
+                <h2>About Me</h2>
+                <p>Introduce yourself to the world.</p>
+              </div>
+
+              <label for="about">Your Introduction</label>
+              <textarea
+                id="about"
+                class="form-control"
+                rows="6"
+                placeholder="Tell us about yourself, your interests and your professional journey..."
+              ></textarea>
+            </div>
+
+            <!-- STEP 3: SKILLS -->
+            <div class="form-step">
+              <div class="form-heading">
+                <h2>Your Skills</h2>
+                <p>Highlight what you're good at.</p>
+              </div>
+
+              <label for="skills">Skills</label>
+              <textarea
+                id="skills"
+                class="form-control"
+                rows="5"
+                placeholder="HTML, CSS, JavaScript, Bootstrap, Communication..."
+              ></textarea>
+
+              <small class="form-hint">Separate each skill with a comma.</small>
+            </div>
+
+            <!-- STEP 4: PROJECTS -->
+            <div class="form-step">
+              <div class="form-heading">
+                <h2>Your Projects</h2>
+                <p>Showcase the work you're proud of.</p>
+              </div>
+
+              <label for="projectName">Project Name</label>
+              <input
+                type="text"
+                id="projectName"
+                class="form-control mb-4"
+                placeholder="e.g. Expense Tracker"
+              />
+
+              <label for="projectDescription">Project Description</label>
+              <textarea
+                id="projectDescription"
+                class="form-control"
+                rows="4"
+                placeholder="Describe what your project does and the technologies used..."
+              ></textarea>
+
+              <label for="projectLink" class="mt-4">Project Link</label>
+              <input
+                type="url"
+                id="projectLink"
+                class="form-control"
+                placeholder="https://github.com/username/project"
+              />
+            </div>
+
+            <!-- STEP 5: EDUCATION -->
+            <div class="form-step">
+              <div class="form-heading">
+                <h2>Education</h2>
+                <p>Share your academic background.</p>
+              </div>
+
+              <label for="degree">Degree / Qualification</label>
+              <input
+                type="text"
+                id="degree"
+                class="form-control mb-4"
+                placeholder="e.g. Bachelor of Computer Applications"
+              />
+
+              <label for="institution">Institution Name</label>
+              <input
+                type="text"
+                id="institution"
+                class="form-control mb-4"
+                placeholder="Your college or university"
+              />
+
+              <label for="graduation">Graduation Year</label>
+              <input
+                type="text"
+                id="graduation"
+                class="form-control"
+                placeholder="e.g. 2028"
+              />
+            </div>
+
+            <!-- STEP 6: SOCIAL LINKS -->
+            <div class="form-step">
+              <div class="form-heading">
+                <h2>Social Links</h2>
+                <p>Let people connect with you.</p>
+              </div>
+
+              <label for="github">GitHub Profile</label>
+              <input
+                type="url"
+                id="github"
+                class="form-control mb-4"
+                placeholder="https://github.com/username"
+              />
+
+              <label for="linkedin">LinkedIn Profile</label>
+              <input
+                type="url"
+                id="linkedin"
+                class="form-control mb-4"
+                placeholder="https://linkedin.com/in/username"
+              />
+
+              <label for="website">Personal Website</label>
+              <input
+                type="url"
+                id="website"
+                class="form-control"
+                placeholder="https://yourwebsite.com"
+              />
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="form-actions">
+              <button
+                type="button"
+                id="prev-btn"
+                class="btn btn-outline-secondary"
+                disabled
+              >
+                ← Previous
+              </button>
+
+              <button type="button" id="next-btn" class="btn btn-primary">
+                Save & Continue →
+              </button>
+
+              <button
+                type="submit"
+                id="finish-btn"
+                class="btn btn-primary"
+                hidden
+              >
+                Finish & Save ✓
+              </button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
